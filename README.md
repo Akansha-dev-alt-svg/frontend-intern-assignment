@@ -19,13 +19,13 @@ Full-stack web application with authentication and dashboard functionality.
 ## Setup Instructions
 
 ### Backend
-cd backend
-npm install
+cd backend ––>
+npm install––>
 npm run dev
 
 ### Frontend
-cd frontend
-npm install
+cd frontend ––>
+npm install ––>
 npm start
 
 
